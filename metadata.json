@@ -1,0 +1,6 @@
+{
+  "name": "Teacher Training & Optimization Framework",
+  "description": "A full-stack teacher training, scheduling, and student analytics dashboard with automated daily routine and lesson planners, supported by PostgreSQL and supervised machine learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

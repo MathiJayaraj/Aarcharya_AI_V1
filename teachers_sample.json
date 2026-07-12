@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Jenkins",
+    "exp": 8.5,
+    "eng": 4.8,
+    "avail": 20,
+    "desc": "Expert in Mathematics and Algebra, teaches Grade 8-10"
+  },
+  {
+    "id": 2,
+    "name": "Michael Chang",
+    "exp": 12.0,
+    "eng": 4.2,
+    "avail": 15,
+    "desc": "Senior Physics and Chemistry teacher with laboratory focus"
+  },
+  {
+    "id": 3,
+    "name": "Elena Rostova",
+    "exp": 3.0,
+    "eng": 4.5,
+    "avail": 25,
+    "desc": "English literature and creative writing coordinator"
+  },
+  {
+    "id": 4,
+    "name": "David Kojo",
+    "exp": 6.0,
+    "eng": 3.9,
+    "avail": 10,
+    "desc": "History, civics, and humanities tutor with bilingual experience"
+  },
+  {
+    "id": 5,
+    "name": "Amelia Vance",
+    "exp": 7.5,
+    "eng": 4.7,
+    "avail": 30,
+    "desc": "Expert biology and genetics instructor"
+  },
+  {
+    "id": 6,
+    "name": "Rajesh Patel",
+    "exp": 9.0,
+    "eng": 4.6,
+    "avail": 18,
+    "desc": "Advanced calculus and computer science specialist"
+  }
+]
